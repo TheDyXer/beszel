@@ -82,6 +82,8 @@
 
 - Add Proxmox VE guest monitoring, with charts for running VMs and LXC containers and a guests table, enabled with `PROXMOX_TOKEN`
 
+- Fix 404 status when opening the Proxmox Guests page directly
+
 - Add an opt-in MCP server with read-only monitoring tools for AI clients (#2816, #2875, #3031)
 
 - Add an API keys settings page (#2786)

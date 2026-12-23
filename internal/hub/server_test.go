@@ -21,6 +21,7 @@ func TestIsAppRoute(t *testing.T) {
 		{"/Containers", "/", true},
 		{"/smart", "/", true},
 		{"/monitors", "/", true},
+		{"/proxmox", "/", true},
 		{"/forgot-password", "/", true},
 		{"/request-otp", "/", true},
 		{"/system/abc123", "/", true},
